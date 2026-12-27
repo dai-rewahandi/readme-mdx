@@ -18,7 +18,7 @@
 
 <Seo
 	title="Tentang Saya — Dai Rewahandi"
-	description="Profil Dai Rewahandi: perjalanan di bidang pemrograman, akuntansi, fotografi, serta ketertarikan pada sejarah militer dan mekanika senjata api."
+	description="Profil Dai Rewahandi: perjalanan di bidang fotografi, pemrograman, akuntansi, serta ketertarikan pada sejarah militer dan mekanika senjata api."
 	type="profile"
 />
 
@@ -26,12 +26,15 @@
 	<article class="about detail">
 		<header>
 			<h1>About Me</h1>
-			<p>Dai Rewahandi — Developer, Accountant, Photographer, and Military Enthusiast.</p>
+			<p>
+				Dai Rewahandi — Photographer, Full-Stack Web Developer, Accountant &amp; Military
+				Enthusiast.
+			</p>
 		</header>
 
 		<section aria-label="Personal Introduction">
 			<p>
-				Saya Dai Rewahandi, seorang full-stack web developer, accountant, photographer, serta
+				Saya Dai Rewahandi, seorang photographer, full-stack web developer, accountant, serta
 				firearms and military enthusiast. Ketertarikan saya terhadap berbagai bidang tersebut tumbuh
 				dari rasa ingin tahu tentang bagaimana sesuatu bekerja, bagaimana sebuah proses dibangun,
 				dan bagaimana detail kecil dapat memengaruhi hasil akhir.
@@ -110,7 +113,7 @@
 			<h2>Perspective</h2>
 
 			<p>
-				Bagi saya, pemrograman, akuntansi, fotografi, eksperimen perangkat keras dan perangkat
+				Bagi saya, fotografi, pemrograman, akuntansi, eksperimen perangkat keras dan perangkat
 				lunak, serta kajian militer memiliki satu benang merah: rasa ingin tahu terhadap detail,
 				struktur, mekanisme, dan prinsip yang membuat sesuatu dapat bekerja secara efektif dan
 				andal.

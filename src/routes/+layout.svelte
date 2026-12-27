@@ -21,7 +21,7 @@
 				url: SITE_URL,
 				image: DEFAULT_OG_IMAGE,
 				email: 'mailto:dairewahandi@gmail.com',
-				jobTitle: 'Full-Stack Web Developer, Accountant & Photographer',
+				jobTitle: 'Photographer, Full-Stack Web Developer & Accountant',
 				nationality: {
 					'@type': 'Country',
 					name: 'Indonesia'
