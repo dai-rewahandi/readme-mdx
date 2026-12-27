@@ -1,11 +1,11 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
+	import Icon from '@iconify/svelte';
 	import { onMount } from 'svelte';
 
 	onMount(async () => {
 		const gsapModule = await import('gsap');
 		const gsap = gsapModule.default;
-		const { SplitText } = await import('gsap/SplitText');
-		gsap.registerPlugin(SplitText);
 
 		gsap.from('.detail > *', {
 			opacity: 0,
@@ -14,10 +14,15 @@
 			ease: 'power2.inOut'
 		});
 	});
-	import Icon from '@iconify/svelte';
 </script>
 
-<main class="grow">
+<Seo
+	title="Tentang Saya — Dai Rewahandi"
+	description="Profil Dai Rewahandi: perjalanan di bidang pemrograman, akuntansi, fotografi, serta ketertarikan pada sejarah militer dan mekanika senjata api."
+	type="profile"
+/>
+
+<div class="grow">
 	<article class="about detail">
 		<header>
 			<h1>About Me</h1>
@@ -112,4 +117,4 @@
 			</p>
 		</section>
 	</article>
-</main>
+</div>

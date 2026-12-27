@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Icon from '@iconify/svelte';
 	import { onMount } from 'svelte';
-	import eye from '../../../lib/assets/icons8-eye.gif';
+	import eye from '$lib/assets/icons8-eye.gif';
 
 	onMount(async () => {
 		const gsapModule = await import('gsap');
@@ -28,7 +28,7 @@
 
 <nav class="flex h-32 items-center justify-between">
 	<div class="flex items-center gap-2">
-		<img src={eye} alt="eye" class="h-5 w-5" /><a href="/" class="">
+		<img src={eye} alt="" aria-hidden="true" class="h-5 w-5" /><a href="/" class="">
 			<span id="title" class="flex"> Dai Rewahandi </span></a
 		>
 	</div>
@@ -47,7 +47,7 @@
 		<a href="https://twitter.com/dai_rewahandi" aria-label="Twitter">
 			<Icon icon="line-md:twitter-x" />
 		</a>
-		<a href="https://reddit.com/dai_rewahandi" aria-label="Reddit">
+		<a href="https://reddit.com/u/dai_rewahandi" aria-label="Reddit">
 			<Icon icon="line-md:reddit" />
 		</a>
 	</div>
