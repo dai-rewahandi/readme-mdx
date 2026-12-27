@@ -34,8 +34,5 @@ ul {
     @apply list-disc pl-5 my-2;
     li {
         @apply my-1;
-        a {
-            @apply text-gray-600 underline font-semibold cursor-pointer hover:text-blue-700 transition-colors;
         }
-    }
 }

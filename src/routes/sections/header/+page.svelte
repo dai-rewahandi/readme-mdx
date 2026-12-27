@@ -28,8 +28,9 @@
 
 <nav class="flex h-32 items-center justify-between">
 	<div class="flex items-center gap-2">
-		<img src={eye} alt="eye" class="h-5 w-5" />
-		<span id="title" class="flex">Dai Rewahandi</span>
+		<img src={eye} alt="eye" class="h-5 w-5" /><a href="/" class="">
+			<span id="title" class="flex"> Dai Rewahandi </span></a
+		>
 	</div>
 	<div
 		class="flex gap-2 [&>a]:cursor-pointer [&>a]:rounded-full [&>a]:p-1 [&>a]:transition-transform [&>a]:duration-100 [&>a]:hover:scale-120 [&>a]:hover:bg-gray-200"
@@ -45,6 +46,9 @@
 		</a>
 		<a href="https://twitter.com/dai_rewahandi" aria-label="Twitter">
 			<Icon icon="line-md:twitter-x" />
+		</a>
+		<a href="https://reddit.com/dai_rewahandi" aria-label="Reddit">
+			<Icon icon="line-md:reddit" />
 		</a>
 	</div>
 </nav>

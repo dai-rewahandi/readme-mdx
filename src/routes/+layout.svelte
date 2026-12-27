@@ -6,9 +6,34 @@
 </script>
 
 <svelte:head>
-	<title>Dai_rewahandi</title>
-	<meta name="description" content="Personal Website" />
-	<link rel="icon" href="src/lib/assets/favicon.ico" type="image/x-icon" />
+	<title>dai_rewahandi</title>
+	<meta
+		name="description"
+		content="Dai Rewahandi is an Indonesian photographer, accountant, full-stack web developer ,and firearms and military enthusiast with interests in visual storytelling, technology, and military history."
+	/>
+
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+	<link rel="apple-touch-icon" sizes="180x180" href="/favicon.png" />1
+
+	<meta
+		property="og:title"
+		content="Dai Rewahandi — Photographer, Web Developer · Military & Firearms Enthusiast"
+	/>
+	<meta property="og:image" content="https://me.dairewahandi.or.id/cover.jpeg" />
+	<meta property="og:url" content="https://me.dairewahandi.or.id" />
+	<meta property="og:type" content="website" />
+
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta
+		name="twitter:title"
+		content="Dai Rewahandi — Photographer, Web Developer · Military & Firearms Enthusiast"
+	/>
+	<meta
+		name="twitter:description"
+		content="Dai Rewahandi is an Indonesian photographer, accountant, full-stack web developer ,and firearms and military enthusiast with interests in visual storytelling, technology, and military history."
+	/>
+	<meta name="twitter:image" content="https://me.dairewahandi.or.id/cover.jpeg" />
+
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" />
 	<link
@@ -17,7 +42,7 @@
 	/>
 </svelte:head>
 
-<main class="mx-auto w-[80%] max-w-[900px] text-gray-700">
+<main class="mx-auto flex min-h-dvh w-[80%] max-w-255 flex-col text-gray-700">
 	<Header />
 	{@render children()}
 	<Footer />
