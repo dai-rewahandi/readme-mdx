@@ -34,10 +34,11 @@
 
 		<section aria-label="Personal Introduction">
 			<p>
-				Saya Dai Rewahandi, seorang photographer, full-stack web developer, accountant, serta
-				firearms and military enthusiast. Perjalanan saya mendalami berbagai bidang tersebut tumbuh
-				dari rasa ingin tahu tentang bagaimana sesuatu bekerja, bagaimana sebuah proses dibangun,
-				dan bagaimana detail kecil dapat memengaruhi hasil akhir.
+				Saya Dai Rewahandi, berasal dari Tasikmalaya dan saat ini tinggal di Tangerang. Saya seorang
+				photographer, full-stack web developer, accountant, serta firearms and military enthusiast.
+				Perjalanan saya mendalami berbagai bidang tersebut tumbuh dari rasa ingin tahu tentang
+				bagaimana sesuatu bekerja, bagaimana sebuah proses dibangun, dan bagaimana detail kecil
+				dapat memengaruhi hasil akhir.
 			</p>
 		</section>
 
