@@ -35,7 +35,7 @@
 		<section aria-label="Personal Introduction">
 			<p>
 				Saya Dai Rewahandi, seorang photographer, full-stack web developer, accountant, serta
-				firearms and military enthusiast. Ketertarikan saya terhadap berbagai bidang tersebut tumbuh
+				firearms and military enthusiast. Perjalanan saya mendalami berbagai bidang tersebut tumbuh
 				dari rasa ingin tahu tentang bagaimana sesuatu bekerja, bagaimana sebuah proses dibangun,
 				dan bagaimana detail kecil dapat memengaruhi hasil akhir.
 			</p>
@@ -66,7 +66,7 @@
 			<a
 				href="https://github.com/dai-rewahandi"
 				aria-label="GitHub"
-				class="flex items-center text-black gap-2"
+				class="flex items-center gap-2 text-black"
 			>
 				<Icon icon="line-md:github" /> dai-rewahandi
 			</a>
@@ -76,14 +76,15 @@
 			<h2>Photography</h2>
 
 			<p>
-				Saya juga memiliki ketertarikan pada fotografi, terutama dalam menangkap momen,
-				mengeksplorasi komposisi, serta memahami bagaimana cahaya dan perspektif membentuk sebuah
-				visual.
+				Saya mendalami fotografi, terutama dalam menangkap momen, mengeksplorasi komposisi, serta
+				memahami bagaimana cahaya dan perspektif membentuk sebuah visual. Portofolio foto saya
+				tersedia di
+				<a href="https://gallery.dairewahandi.or.id">gallery.dairewahandi.or.id</a>.
 			</p>
 			<a
 				href="https://instagram.com/de_fotograph"
 				aria-label="Instagram"
-				class="flex items-center text-black gap-2"
+				class="flex items-center gap-2 text-black"
 			>
 				<Icon icon="line-md:instagram" /> de_fotograph
 			</a>
@@ -93,10 +94,10 @@
 			<h2>Military & Firearms</h2>
 
 			<p>
-				Di luar dunia teknologi dan fotografi, saya memiliki ketertarikan mendalam pada sejarah
-				militer, doktrin, persenjataan, mekanika senjata api, balistik, dan konfigurasi perlengkapan
-				militer. Saya tertarik mempelajari prinsip rekayasa, presisi, serta keandalan yang
-				diterapkan dalam sistem pertahanan dan teknologi militer.
+				Di luar dunia teknologi dan fotografi, saya mendalami sejarah militer, doktrin,
+				persenjataan, mekanika senjata api, balistik, dan konfigurasi perlengkapan militer. Saya
+				mempelajari prinsip rekayasa, presisi, serta keandalan yang diterapkan dalam sistem
+				pertahanan dan teknologi militer.
 			</p>
 		</section>
 
@@ -104,8 +105,8 @@
 			<h2>Accounting</h2>
 
 			<p>
-				Latar belakang saya di bidang akuntansi juga membentuk ketertarikan terhadap struktur,
-				ketelitian, pengolahan informasi, dan proses analitis.
+				Latar belakang saya di bidang akuntansi juga membentuk ketelitian serta kebiasaan berpikir
+				terstruktur dalam pengolahan informasi dan proses analitis.
 			</p>
 		</section>
 
